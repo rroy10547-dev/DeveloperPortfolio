@@ -1,0 +1,10 @@
+===== SYSTEM REPORT =====
+Name: Rohan | Roll No: 2601010066 | Date: Tue Dec  8 08:08:56 UTC 2026
+CPU Model: 12th Gen Intel(R) Core(TM) i3-1215U
+CPU Cores: 8
+Total Memory: 3.7Gi | Used Memory: 445Mi
+--- Top 3 processes by CPU ---
+roy87       1128  100  0.1   7160  4360 pts/0    R+   08:08   0:00 ps aux
+root           1  0.3  0.4  24560 15564 ?        Ss   08:01   0:01 /sbin/init
+root         271  0.2  0.8 123460 32688 ?        Ssl  08:01   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+Report generated successfully.
