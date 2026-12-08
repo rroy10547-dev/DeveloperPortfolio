@@ -9,7 +9,7 @@
 - Data Structures
 - Databases (SQL)
 - Web basics (HTML, CSS, JavaScript)
-- **Certification goal:** <apna certification likho, jaise "Google IT Automation with Python" ya "Oracle Database Foundations">
+- **Certification goal:** Google IT Automation with Python (Coursera)
 
 ## Semester 3 onwards
 - **Specialisation track:** Full-Stack Development
